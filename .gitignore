@@ -1,0 +1,8 @@
+﻿*.exe
+*.pdf
+*.zip
+*.rar
+*.pkl
+*.h5
+*.pt
+__pycache__/
